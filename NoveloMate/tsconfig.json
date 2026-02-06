@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": false,
+    "jsx": "preserve",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "lib": ["ESNext", "DOM"],
+    "types": [],
+    "skipLibCheck": true
+  },
+  "include": [
+    "main.ts",
+    "App.vue",
+    "components/**/*",
+    "store/**/*",
+    "**/*.vue",
+    "shims-vue.d.ts"
+  ]
+}
